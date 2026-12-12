@@ -1,0 +1,50 @@
+{
+    "accuracy": 1.0,
+    "classification_report": {
+        "High": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 161.0
+        },
+        "Low": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 57.0
+        },
+        "Medium": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 91.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 309.0
+        },
+        "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 309.0
+        }
+    },
+    "features": [
+        "age",
+        "gender",
+        "major",
+        "GPA",
+        "course_load",
+        "avg_course_grade",
+        "attendance_rate",
+        "lms_logins_past_month",
+        "avg_session_duration_minutes",
+        "assignment_submission_rate",
+        "forum_participation_count",
+        "video_completion_rate"
+    ]
+}
